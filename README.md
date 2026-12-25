@@ -1,76 +1,142 @@
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Camila Rodríguez, desarrolladora full stack y creadora de Aemi Code">
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/banner-movil.svg">
+  <img src="assets/banner.svg" width="100%" alt="Camila Rodríguez. Software Developer, Backend y Full Stack. Python, TypeScript, C# y SQL. Fundadora de Aemi Code.">
+</picture>
+
+<p align="right"><sub><b>Español</b> · <a href="README.en.md">English</a></sub></p>
 
 <p align="center">
-  <a href="https://aemicodex.com.ar/"><img src="assets/boton-web.svg" height="40" alt="Sitio web de Aemi Code"></a>
-  <a href="https://www.instagram.com/aemicodex/"><img src="assets/boton-instagram.svg" height="40" alt="Instagram de Aemi Code"></a>
-  <a href="mailto:camilardzdev@gmail.com"><img src="assets/boton-email.svg" height="40" alt="Escribirme un email"></a>
+  <a href="https://aemicodex.com.ar/portfolio"><img src="assets/enlaces/portfolio.svg" height="44" alt="Portfolio IT"></a>
+  <a href="mailto:camilardzdev@gmail.com?subject=Oportunidad%20laboral"><img src="assets/enlaces/email.svg" height="44" alt="Email"></a>
+  <a href="https://aemicodex.com.ar"><img src="assets/enlaces/aemi-code.svg" height="44" alt="Aemi Code"></a>
+  <a href="https://www.instagram.com/aemicodex"><img src="assets/enlaces/instagram.svg" height="44" alt="Instagram"></a>
 </p>
 
-## ♡ Sobre mí
+## Sobre mí
 
-Soy **Camila Rodríguez**, técnica en Programación y creadora de **[Aemi Code](https://aemicodex.com.ar/)**.
+Soy Camila Rodríguez, técnica en Programación, desarrolladora de software y estudiante de la Licenciatura en Ciberdefensa.
 
-Combino programación y diseño para crear páginas web, tiendas online y sistemas a medida para emprendedores y negocios. Trabajo 100 % online.
+Trabajo sobre todo en backend y full stack: APIs REST, sistemas de gestión y aplicaciones web, con validación de datos, control de acceso y pruebas automatizadas.
 
-Busco trabajo como **desarrolladora full stack junior**.
+**Busco trabajo como Backend Developer o Full Stack Developer Junior.** También soy la creadora de [Aemi Code](https://aemicodex.com.ar), donde desarrollo soluciones digitales a medida.
 
-## ♡ Tecnologías
+## Tecnologías
+
+**Backend y lenguajes**
+
+<img src="assets/stack/python.svg" height="40" alt="Python">
+<img src="assets/stack/typescript.svg" height="40" alt="TypeScript">
+<img src="assets/stack/nodejs.svg" height="40" alt="Node.js">
+<img src="assets/stack/csharp.svg" height="40" alt="C#">
+<img src="assets/stack/dotnet.svg" height="40" alt=".NET">
+<img src="assets/stack/javascript.svg" height="40" alt="JavaScript">
+<img src="assets/stack/fastify.svg" height="40" alt="Fastify">
+<img src="assets/stack/flask.svg" height="40" alt="Flask">
+<img src="assets/stack/sqlalchemy.svg" height="40" alt="SQLAlchemy">
+<img src="assets/stack/openapi.svg" height="40" alt="OpenAPI">
+
+**Bases de datos**
+
+<img src="assets/stack/postgresql.svg" height="40" alt="PostgreSQL">
+<img src="assets/stack/mysql.svg" height="40" alt="MySQL">
+
+**Testing y calidad de software**
+
+<img src="assets/stack/pytest.svg" height="40" alt="pytest">
+<img src="assets/stack/vitest.svg" height="40" alt="Vitest">
+<img src="assets/stack/playwright.svg" height="40" alt="Playwright">
+<img src="assets/stack/xunit.svg" height="40" alt="xUnit">
+<img src="assets/stack/eslint.svg" height="40" alt="ESLint">
 
 **Frontend**
 
-<img src="assets/tec-frontend.svg" width="560" alt="HTML5, CSS3, JavaScript, TypeScript, React, Astro y Tailwind CSS">
+<img src="assets/stack/astro.svg" height="40" alt="Astro">
+<img src="assets/stack/tailwind-css.svg" height="40" alt="Tailwind CSS">
+<img src="assets/stack/html5.svg" height="40" alt="HTML5">
+<img src="assets/stack/css3.svg" height="40" alt="CSS3">
 
-**Backend y datos**
+**DevOps y herramientas**
 
-<img src="assets/tec-backend.svg" width="560" alt="Python, Flask, Node.js, C# y .NET, MySQL, PostgreSQL y MongoDB">
+<img src="assets/stack/docker.svg" height="40" alt="Docker">
+<img src="assets/stack/github-actions.svg" height="40" alt="GitHub Actions">
+<img src="assets/stack/git.svg" height="40" alt="Git">
 
-**Plataformas y herramientas**
+## Proyectos
 
-<img src="assets/tec-herramientas.svg" width="397" alt="WordPress, WooCommerce, Git, GitHub y Docker">
+### 01 · Booking Platform API
 
-## ♡ Proyectos destacados
+**Backend Engineering**
 
-<p align="center">
-  <a href="https://github.com/camilardzdev-prog/alero-inmobiliaria"><img src="assets/proyecto-alero-inmobiliaria.svg" width="380" alt="Alero Inmobiliaria: buscador de propiedades hecho con Astro, TypeScript y Tailwind"></a>
-  <a href="https://github.com/camilardzdev-prog/aemi-control-de-stock"><img src="assets/proyecto-aemi-control-de-stock.svg" width="380" alt="Aemi Control de Stock: ventas, stock y cuentas corrientes con Python, Flask y MySQL"></a>
-  <a href="https://github.com/camilardzdev-prog/booking-platform-api"><img src="assets/proyecto-booking-platform-api.svg" width="380" alt="Booking Platform API: API de turnos con Node.js, Fastify y PostgreSQL"></a>
-  <a href="https://github.com/camilardzdev-prog/DupliScan"><img src="assets/proyecto-dupliscan.svg" width="380" alt="DupliScan: buscador de archivos duplicados para Windows hecho con C# y .NET"></a>
-</p>
+<a href="https://github.com/camilardzdev-prog/booking-platform-api"><img src="assets/proyectos/booking-platform-api.webp" width="380" align="right" alt="Documentación OpenAPI de Booking Platform API: endpoints de disponibilidad y reservas"></a>
 
-<details>
-<summary><b>Alero Inmobiliaria: detalles técnicos</b></summary>
+API REST multi-tenant de turnos: cada organización administra sus profesionales, servicios, horarios y reservas.
 
-- Filtros por operación, zona, dormitorios y precio, guardados en la dirección para compartir la búsqueda.
-- 40 pruebas con Playwright y axe: búsqueda, uso con teclado, cabeceras de seguridad y accesibilidad.
-- [Ver la demo](https://alero-inmobiliaria.camilardzdev.workers.dev)
+- **Sin reservas dobles:** PostgreSQL rechaza los turnos superpuestos con una restricción de exclusión.
+- **Reintentos seguros:** repetir un pedido con la misma `Idempotency-Key` devuelve la reserva original.
+- **Permisos por rol** (RBAC) y datos separados por organización.
 
-</details>
+`TypeScript` `Fastify` `PostgreSQL` `Zod` `Vitest` `Docker`
 
-<details>
-<summary><b>Aemi Control de Stock: detalles técnicos</b></summary>
+[Código](https://github.com/camilardzdev-prog/booking-platform-api) · [Arquitectura](https://github.com/camilardzdev-prog/booking-platform-api/blob/main/docs/architecture.md) · [Decisiones técnicas](https://github.com/camilardzdev-prog/booking-platform-api/tree/main/docs/adr)
 
-- Cada movimiento de stock queda registrado y no se puede editar ni borrar.
-- Pruebas contra un MySQL y un navegador reales, con pytest y Playwright.
-- [Casos resueltos](https://github.com/camilardzdev-prog/aemi-control-de-stock/blob/main/docs/CASOS.md)
+<br clear="both">
 
-</details>
+### 02 · Aemi Control de Stock
 
-<details>
-<summary><b>Booking Platform API: detalles técnicos</b></summary>
+**Full Stack Business Application**
 
-- PostgreSQL rechaza los turnos superpuestos, aunque los pedidos lleguen al mismo tiempo.
-- Contraseñas con Argon2id, roles y reintentos seguros con `Idempotency-Key`.
+<a href="https://github.com/camilardzdev-prog/aemi-control-de-stock"><img src="assets/proyectos/aemi-control-de-stock.webp" width="380" align="right" alt="Pantalla de análisis de Aemi Control de Stock con ventas, margen y gráficos de datos ficticios"></a>
 
-</details>
+Sistema web de stock, ventas y cuentas de clientes para comercios. Es un proyecto de portfolio con datos ficticios.
 
-<details>
-<summary><b>DupliScan: detalles técnicos</b></summary>
+- **Stock trazable:** cada cambio queda registrado como un movimiento que no se edita.
+- **Consulta SQL optimizada:** el informe de un día pasó de 195 a 1,1 ms.<br><sub>Mediana de 15 ejecuciones, 60.000 ventas ficticias, MySQL 8.4. [Cómo se midió](https://github.com/camilardzdev-prog/aemi-control-de-stock/blob/main/docs/CASOS.md).</sub>
+- **Cinco roles** y pruebas unitarias, de integración y E2E.
 
-- Un mismo motor en C# para la aplicación de Windows Forms y la línea de comandos.
-- Solo lee archivos: nunca los borra ni los modifica.
+`Python` `Flask` `SQLAlchemy` `MySQL` `JavaScript` `pytest`
 
-</details>
+[Código](https://github.com/camilardzdev-prog/aemi-control-de-stock) · [Presentación](https://camilardzdev-prog.github.io/aemi-control-de-stock/) · [Arquitectura](https://github.com/camilardzdev-prog/aemi-control-de-stock/blob/main/docs/ARQUITECTURA.md)
 
-<sub>Son proyectos de portfolio. Alero es una inmobiliaria ficticia y los datos de Control de Stock son de ejemplo.</sub>
+<br clear="both">
+
+### 03 · DupliScan
+
+**Desktop Software & File Processing**
+
+<a href="https://github.com/camilardzdev-prog/DupliScan"><img src="assets/proyectos/dupliscan.webp" width="380" align="right" alt="Salida de DupliScan en la terminal: encuentra dos archivos idénticos en la carpeta de ejemplo"></a>
+
+Aplicación de escritorio y línea de comandos que encuentra archivos duplicados por su contenido, aunque tengan otro nombre.
+
+- **Lectura por bloques:** calcula SHA-256 sin cargar el archivo completo en memoria.
+- **Menos lecturas:** solo compara archivos del mismo tamaño y confirma byte por byte.
+- **No modifica ni borra** ningún archivo.
+
+`C#` `.NET` `Windows Forms` `xUnit`
+
+[Código](https://github.com/camilardzdev-prog/DupliScan)
+
+<br clear="both">
+
+### 04 · Alero Inmobiliaria
+
+**Frontend Web Application**
+
+<a href="https://github.com/camilardzdev-prog/alero-inmobiliaria"><img src="assets/proyectos/alero-inmobiliaria.webp" width="380" align="right" alt="Portada de Alero Inmobiliaria con el buscador de propiedades"></a>
+
+Sitio inmobiliario con buscador de propiedades. Es una demo: la agencia y las propiedades son ficticias.
+
+- **Diseño responsive** con imágenes adaptadas a cada pantalla.
+- **Accesibilidad** revisada con axe-core en las pruebas.
+- **40 pruebas automatizadas** de búsqueda, navegación, carga y seguridad.
+
+`Astro` `TypeScript` `Tailwind CSS` `Cloudflare Workers`
+
+[Código](https://github.com/camilardzdev-prog/alero-inmobiliaria) · [Ver demo](https://alero-inmobiliaria.camilardzdev.workers.dev)
+
+<br clear="both">
+
+## Aemi Code
+
+Mi marca de desarrollo independiente: sitios web, tiendas online y sistemas a medida.
+
+[aemicodex.com.ar](https://aemicodex.com.ar) · [Consultar por un proyecto](mailto:camilardzdev@gmail.com?subject=Consulta%20para%20Aemi%20Code)
